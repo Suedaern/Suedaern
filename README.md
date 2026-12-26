@@ -35,7 +35,7 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 - 🩺 Multi-stage deep-learning pipelines that screen medical images: risk scoring, tissue density estimation, lesion classification and localisation without pixel-level labels
 - 🤖 Multimodal assistants that combine image understanding with large language models and read medical reports
 - 🧠 Disease prediction models from MRI scans and from handwriting data
-- 🛰️ Environmental ML pipelines on satellite data, such as forest-fire intensity estimation
+- 🛰️ Environmental ML pipelines on satellite data, such as forest-fire brightness estimation
 - ☀️ Solar energy and irradiance forecasting with ensemble and transfer learning, explained with XAI
 - 🧬 Interpretable symbolic classifiers evolved on Vision Transformer embeddings for synthetic (AI-generated) image detection
 - 🌡️ IoT systems with sensors and a mobile app for real-time monitoring and remote control
@@ -50,11 +50,11 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 | Project | What it does |
 |---|---|
 | 🧬 **[ViT + Genetic Programming](https://github.com/Suedaern/vit-gp-synthetic-detection)** | Evolutionary symbolic classifiers vs. MLP / LinearSVC / Random Forest on frozen ViT-B/16 embeddings for synthetic image detection (CIFAKE), with nested CV, parsimony and seed-stability analysis |
-| 🩺 **MEDWISE** | Multimodal medical AI assistant (25 weeks): Swin Transformer for images + Llama / Mistral 7B for language, PDF medical report understanding and session memory with SQLite |
+| 🩺 **[MEDWISE](https://github.com/Suedaern/medwise)** | Multimodal medical AI assistant (25 weeks): Swin Transformer for images + Llama / Mistral 7B for language, PDF medical report understanding and session memory with SQLite |
 | ✍️ **[Alzheimer's Prediction from Handwriting](https://github.com/Suedaern/AlzheimerClassification)** | Ensemble models (XGBoost, Random Forest) that predict Alzheimer's disease from handwriting features (DARWIN dataset) |
-| 🔥 **[FireForest](https://github.com/Suedaern/FireForest)** | ML pipeline estimating fire radiative power of forest fires in Türkiye from NASA MODIS satellite data |
+| 🔥 **[FireForest](https://github.com/Suedaern/FireForest)** | ML pipeline on NASA MODIS fire detections in Türkiye (2000–2021) that estimates fire brightness from location, confidence and fire radiative power |
 | 🧠 **Alzheimer's Severity Classification** | CNN-based deep-learning model that classifies Alzheimer's disease severity from MRI scans |
-| 🌡️ **[Smart Environmental Control](https://github.com/Suedaern/MicroProcessorsAndroidApp)** | Raspberry Pi + sensors for real-time monitoring, with a mobile app that controls heating/cooling over Bluetooth |
+| 🌡️ **Smart Environmental Control** | Raspberry Pi + sensors for real-time monitoring, with a mobile app that controls heating/cooling over Bluetooth |
 
 ## 🏅 Certificates
 
