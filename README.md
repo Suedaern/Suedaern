@@ -18,12 +18,28 @@
 
 I'm a **Computer Engineer** working on **machine learning, deep learning and MLOps**, with a soft spot for problems where AI meets **healthcare**. I enjoy taking a model all the way from raw data to a working pipeline and evaluating it honestly.
 
-- 🏥 **Now:** AI Software Engineer at **LBSOFT**, building a multi-stage deep-learning pipeline for breast cancer screening on digital mammograms
-- 🎓 **Studying:** M.Sc. in Computer Engineering (thesis track) at **Ankara University** · CGPA 3.69/4.00
-- 🔬 **Researching:** evolutionary symbolic classification on Vision Transformer embeddings ([vit-gp-synthetic-detection](https://github.com/Suedaern/vit-gp-synthetic-detection))
-- 📄 **Published:** 3 papers, 2 of them at **IEEE ICRERA**
-- ☕ **Backend side:** Java 17 / Spring Boot, REST APIs and PostgreSQL
-- 🌍 **Languages:** Turkish (native), English (B2)
+### 🧠 Areas & methods
+
+| Area | Methods I use |
+|---|---|
+| 🩻 **Medical imaging** | CNN / ConvNeXt backbones, multi-stage (hierarchical) classification, weakly supervised ROI localisation, Multiple Instance Learning, data harmonisation & augmentation against domain / scanner shift |
+| 👁️ **Computer vision** | Vision Transformers (ViT, Swin Transformer), transfer learning, frozen-embedding pipelines |
+| 💬 **LLMs & multimodal AI** | Llama / Mistral 7B, combining vision and language models, document (PDF) understanding, conversational memory |
+| 🧬 **Evolutionary computation** | Genetic programming, symbolic classification, parsimony control, accuracy–complexity trade-off analysis |
+| 📈 **Classical ML & forecasting** | Ensemble learning (XGBoost, Random Forest), regression, feature engineering, time-series forecasting |
+| 🔍 **Evaluation & explainability** | Nested cross-validation, leakage-aware data splits, seed-stability analysis, Explainable AI (XAI) |
+| ⚙️ **MLOps & backend** | Reproducible pipelines, model deployment & monitoring, REST APIs with Java 17 / Spring Boot, PostgreSQL |
+
+### 🛠️ What I build
+
+- 🩺 Multi-stage deep-learning pipelines that screen medical images: risk scoring, tissue density estimation, lesion classification and localisation without pixel-level labels
+- 🤖 Multimodal assistants that combine image understanding with large language models and read medical reports
+- 🧠 Disease prediction models from MRI scans and from handwriting data
+- 🛰️ Environmental ML pipelines on satellite data, such as forest-fire intensity estimation
+- ☀️ Solar energy and irradiance forecasting with ensemble and transfer learning, explained with XAI
+- 🧬 Interpretable symbolic classifiers evolved on Vision Transformer embeddings for synthetic (AI-generated) image detection
+- 🌡️ IoT systems with sensors and a mobile app for real-time monitoring and remote control
+- 🔗 Backend services with RESTful APIs and relational databases
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,java,spring,c,postgres,sqlite,git,github,react,raspberrypi,postman,vscode&perline=8" alt="Tech stack"/>
@@ -56,5 +72,15 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 | 💻 | **JAVA İle Programlamaya Giriş** |
 | 💻 | **TÜBİTAK BİLGEM YTE Bootcamp 2023: Java Eğitimi** |
 | 🩺 | **Sağlıkta Yapay Zeka Sempozyumu** (participation) |
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Suedaern/Suedaern/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Suedaern/Suedaern/output/github-snake.svg"/>
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Suedaern/Suedaern/output/github-snake.svg"/>
+  </picture>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>
