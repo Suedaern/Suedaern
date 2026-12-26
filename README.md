@@ -40,4 +40,21 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 | 🧠 **Alzheimer's Severity Classification** | CNN-based deep-learning model that classifies Alzheimer's disease severity from MRI scans |
 | 🌡️ **[Smart Environmental Control](https://github.com/Suedaern/MicroProcessorsAndroidApp)** | Raspberry Pi + sensors for real-time monitoring, with a mobile app that controls heating/cooling over Bluetooth |
 
+## 🏅 Certificates
+
+| | Certificate | Issuer | Year |
+|---|---|---|---|
+| 🤖 | **MLOps** | BTK Akademi | 2026 |
+| 🤖 | **Derin Öğrenmeye Giriş** | BTK Akademi | 2025 |
+| 🤖 | **Makine Öğrenmesi** | BTK Akademi | 2025 |
+| 🤖 | **Deep Learning ve Python: A'dan Z'ye Derin Öğrenme** · [verify](https://ude.my/UC-7698773f-c723-4935-ae66-c9298f3d26f1) | Udemy · DATAI Team (9 h) | 2025 |
+| 🤖 | **Machine Learning ve Python: A'dan Z'ye Makine Öğrenmesi** · [verify](https://ude.my/UC-5ab6fff0-0fb5-4cfd-8eb1-e617d7da2ab6) | Udemy · DATAI Team (18 h) | 2025 |
+| 🤖 | **Python A-Z™: Veri Bilimi ve Machine Learning** · [verify](https://ude.my/UC-8789a643-023f-4a6f-a710-d9493b1891c3) | Udemy · Veri Bilimi Okulu (50 h) | 2025 |
+| 📊 | **Veri Bilimi için Temel İstatistik** | BTK Akademi | 2025 |
+| 📊 | **Data Visualization: A'dan Z'ye Veri Görselleştirme** · [verify](https://ude.my/UC-455b95f8-d706-4bf0-b70d-930d173c36c5) | Udemy · DATAI Team (10.5 h) | 2025 |
+| 💻 | **Sıfırdan İleri Seviye Python Programlama** | BTK Akademi | 2023 |
+| 💻 | **JAVA İle Programlamaya Giriş** | BTK Akademi | 2023 |
+| 💻 | **TÜBİTAK BİLGEM YTE Bootcamp 2023: Java Eğitimi** | TÜBİTAK BİLGEM YTE · Uzaktan Eğitim Kapısı | 2023 |
+| 🩺 | **Sağlıkta Yapay Zeka Sempozyumu** (participation) | Gazi Üniversitesi | – |
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>
