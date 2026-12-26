@@ -77,13 +77,6 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 
 ## 🚀 Featured projects
 
-<p align="center">
-  <a href="https://github.com/Suedaern/vit-gp-synthetic-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Suedaern&repo=vit-gp-synthetic-detection&theme=tokyonight&hide_border=true&border_radius=12" alt="vit-gp-synthetic-detection"/></a>
-  <a href="https://github.com/Suedaern/AlzheimerClassification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Suedaern&repo=AlzheimerClassification&theme=tokyonight&hide_border=true&border_radius=12" alt="AlzheimerClassification"/></a>
-  <a href="https://github.com/Suedaern/FireForest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Suedaern&repo=FireForest&theme=tokyonight&hide_border=true&border_radius=12" alt="FireForest"/></a>
-  <a href="https://github.com/Suedaern/MicroProcessorsAndroidApp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Suedaern&repo=MicroProcessorsAndroidApp&theme=tokyonight&hide_border=true&border_radius=12" alt="MicroProcessorsAndroidApp"/></a>
-</p>
-
 | Project | What it does |
 |---|---|
 | 🧬 **[ViT + Genetic Programming](https://github.com/Suedaern/vit-gp-synthetic-detection)** | Evolutionary symbolic classifiers vs. MLP / LinearSVC / Random Forest on frozen ViT-B/16 embeddings for synthetic image detection (CIFAKE), with nested CV, parsimony and seed-stability analysis |
@@ -102,8 +95,12 @@ I'm a **Computer Engineer** working on **machine learning, deep learning and MLO
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Suedaern&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suedaern&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top languages"/>
+  <img height="165" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
+</p>
+<p align="center">
+  <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img height="165" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+  <img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Suedaern&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
